@@ -1,0 +1,15 @@
+name: plant_disease_app
+description: ML-powered plant disease detection
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  image_picker: ^1.0.5
+  http: ^1.1.2
+  http_parser: ^4.0.2
+
+flutter:
+  uses-material-design: true

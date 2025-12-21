@@ -1,0 +1,12 @@
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
+*.log
+.git/
+.gitignore
+README.md
+test_images_from_internet/
